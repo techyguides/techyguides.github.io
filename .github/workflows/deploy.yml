@@ -23,7 +23,7 @@ jobs:
           if [ ! -f TechyGuides-website.zip ]; then echo "Waiting for TechyGuides-website.zip to be uploaded"; exit 1; fi
           mkdir _site
           unzip -q TechyGuides-website.zip -d _site
-          cp google*.html _site/ 2>/dev/null || true
+          cp google*.html BingSiteAuth.xml _site/ 2>/dev/null || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
